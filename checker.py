@@ -8,7 +8,7 @@ import os
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
 CHAT_ID = os.getenv("CHAT_ID")
 
-SPREADSHEET_ID = "695a3825bbd029c548c4fe551fbc498332946565"
+SPREADSHEET_ID = "1yrrlB3eZZrqj2jXTyTLIrzkrMoRu_667dHeqedguluo"
 
 
 def send_telegram(message):
